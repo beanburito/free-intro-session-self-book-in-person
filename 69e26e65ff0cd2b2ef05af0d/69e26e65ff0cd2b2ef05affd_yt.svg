@@ -1,0 +1,15 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 15" width="22" height="15">
+	<defs>
+		<clipPath clipPathUnits="userSpaceOnUse" id="cp1">
+			<path d="m21.2 2.38c-0.24-0.93-0.98-1.68-1.88-1.91-1.68-0.47-8.32-0.47-8.32-0.47 0 0-6.68 0-8.36 0.47-0.9 0.23-1.64 0.98-1.87 1.91-0.47 1.64-0.47 5.16-0.47 5.16 0 0 0 3.48 0.47 5.16 0.23 0.93 0.97 1.64 1.87 1.87 1.68 0.43 8.36 0.43 8.36 0.43 0 0 6.64 0 8.32-0.43 0.9-0.23 1.64-0.94 1.88-1.87 0.46-1.68 0.46-5.16 0.46-5.16 0 0 0-3.52-0.46-5.16zm-12.39 8.32v-6.32l5.55 3.16z"/>
+		</clipPath>
+		<image  width="22" height="15" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABYAAAAPAQMAAADao60rAAAAAXNSR0IB2cksfwAAAANQTFRFAAAAp3o92gAAAA9JREFUeJxjZGBgYCQTAwACHAAQci6JgQAAAABJRU5ErkJggg=="/>
+	</defs>
+	<style>
+		.s0 { fill: #ffffff } 
+	</style>
+	<g clip-path="url(#cp1)">
+		<path class="s0" d="m21.2 2.38c-0.24-0.93-0.98-1.68-1.88-1.91-1.68-0.47-8.32-0.47-8.32-0.47 0 0-6.68 0-8.36 0.47-0.9 0.23-1.64 0.98-1.87 1.91-0.47 1.64-0.47 5.16-0.47 5.16 0 0 0 3.48 0.47 5.16 0.23 0.93 0.97 1.64 1.87 1.87 1.68 0.43 8.36 0.43 8.36 0.43 0 0 6.64 0 8.32-0.43 0.9-0.23 1.64-0.94 1.88-1.87 0.46-1.68 0.46-5.16 0.46-5.16 0 0 0-3.52-0.46-5.16zm-12.39 8.32v-6.32l5.55 3.16z"/>
+		<use id="Layer 1" href="#img1" x="0" y="0"/>
+	</g>
+</svg>
